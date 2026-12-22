@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.main-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #090979, #30105e, #000);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.countdown-box,
+.celebration {
+  padding: 40px 25px;
+  border: 2px solid gold;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 25px gold;
+  max-width: 650px;
+  width: 100%;
+}
+
+h1 {
+  color: gold;
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.countdown-box p {
+  font-size: 20px;
+  margin: 15px;
+}
+
+.timer {
+  font-size: 100px;
+  font-weight: bold;
+  color: gold;
+  margin: 25px;
+  text-shadow: 0 0 20px orange;
+  animation: pulse 1s infinite;
+}
+
+.fireworks {
+  font-size: 45px;
+  margin: 30px 0;
+}
+
+button {
+  background: gold;
+  color: black;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 30px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: orange;
+}
+
+@keyframes pulse {
+  50% {
+    transform: scale(1.1);
+  }
+}
